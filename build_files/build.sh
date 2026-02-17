@@ -10,10 +10,11 @@ set -ouex pipefail
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
 # this installs a package from fedora repos
-dnf5 install -y tmux nsnake
+dnf5 install -y tmux nsnake fish
 
 useradd -m dragon
 echo "dragon:uwu" | chpasswd
+chsh -s /usr/bin/fish dragon
 
 # Use a COPR Example:
 #
